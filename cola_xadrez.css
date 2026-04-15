@@ -1,0 +1,47 @@
+/* centralizar na tela */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #222;
+}
+
+/* tabuleiro 8x8 */
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(8, 70px);
+  grid-template-rows: repeat(8, 70px);
+  border: 4px solid #333;
+}
+
+/* cada casa */
+.casa {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+}
+
+/* cores */
+.clara {
+  background: #f0d9b5;
+}
+
+.escura {
+  background: #b58863;
+}
+
+/* peças */
+.branca {
+  color: white;
+}
+
+.preta {
+  color: black;
+}
+
+/* hover (diferencial) */
+.casa:hover {
+  background: yellow;
+}
